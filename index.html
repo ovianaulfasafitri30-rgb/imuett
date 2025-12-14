@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Yourr Story</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- halaman awal -->
+  <div class="page active" id="page1">
+    <h1 class="title">YOURR STORY</h1>
+    <p class="subtitle">tempat curhatanmu hari ini</p>
+
+    <div class="bear">ʕ•ᴥ•ʔ</div>
+
+    <button class="btn" onclick="nextPage(2)">
+      ayo tulis ceritamu hari ini
+    </button>
+  </div>
+
+  <!-- halaman curhat -->
+  <div class="page" id="page2">
+    <h2>HOW ARE YOU TODAYY?</h2>
+    <p class="question">ADA CERITA APA HARI INI??</p>
+
+    <textarea placeholder="tulis isi hatimu di sini..."></textarea>
+
+    <div class="emoji-box">
+      <button onclick="chooseMood('happy')">😊</button>
+      <button onclick="chooseMood('sad')">😭</button>
+      <button onclick="chooseMood('angry')">😡</button>
+    </div>
+  </div>
+
+  <!-- halaman hasil -->
+  <div class="page" id="page3">
+    <div class="bear big">ʕ•ᴥ•ʔ</div>
+    <p id="resultText"></p>
+
+    <button class="btn" onclick="nextPage(1)">
+      tulis cerita baru
+    </button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
