@@ -1,0 +1,82 @@
+body {
+  margin: 0;
+  font-family: "Comic Sans MS", cursive;
+  background: #ffd6e8;
+  color: #ff4f8b;
+  text-align: center;
+}
+
+.page {
+  display: none;
+  min-height: 100vh;
+  padding: 40px 20px;
+  box-sizing: border-box;
+}
+
+.page.active {
+  display: block;
+}
+
+.title {
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+.bear {
+  font-size: 60px;
+  margin: 20px 0;
+}
+
+.bear.big {
+  font-size: 80px;
+}
+
+.btn {
+  background: #ff9ecb;
+  border: none;
+  padding: 15px 25px;
+  border-radius: 30px;
+  font-size: 16px;
+  cursor: pointer;
+  color: white;
+  box-shadow: 0 4px 0 #ff6fae;
+}
+
+.btn:hover {
+  transform: translateY(2px);
+  box-shadow: 0 2px 0 #ff6fae;
+}
+
+textarea {
+  width: 80%;
+  max-width: 400px;
+  height: 120px;
+  border-radius: 20px;
+  border: none;
+  padding: 15px;
+  font-family: inherit;
+  margin: 20px 0;
+}
+
+.emoji-box button {
+  font-size: 30px;
+  margin: 10px;
+  padding: 10px 15px;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  background: #ffe6f0;
+}
+
+.emoji-box button:hover {
+  background: #ffb3d9;
+}
+
+.question {
+  font-size: 18px;
+}
